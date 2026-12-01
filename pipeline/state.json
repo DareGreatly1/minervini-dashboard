@@ -4,29 +4,29 @@
    "entry": 385.37,
    "stop": 354.54,
    "since": "2026-10-20",
-   "last": 403.64,
-   "gain_pct": 4.7
+   "last": 400.06,
+   "gain_pct": 3.8
   },
   "AIZ": {
    "entry": 297.76,
    "stop": 273.94,
    "since": "2026-11-04",
-   "last": 324.03,
-   "gain_pct": 8.8
+   "last": 319.43,
+   "gain_pct": 7.3
   },
   "GWW": {
    "entry": 1389.23,
    "stop": 1278.09,
    "since": "2026-11-05",
-   "last": 1432.43,
-   "gain_pct": 3.1
+   "last": 1439.66,
+   "gain_pct": 3.6
   },
   "CAH": {
    "entry": 259.84,
    "stop": 239.05,
    "since": "2026-11-05",
-   "last": 280.81,
-   "gain_pct": 8.1
+   "last": 265.27,
+   "gain_pct": 2.1
   }
  },
  "history": [
@@ -212,12 +212,13 @@
   "AIZ": "HOLD",
   "GWW": "HOLD",
   "CAH": "HOLD",
-  "BAX": "WATCH",
-  "CBOE": "WATCH",
-  "OKTA": "WATCH",
+  "MRNA": "WATCH",
+  "CPAY": "WATCH",
+  "MAS": "WATCH",
   "TRGP": "WATCH",
+  "EXR": "WATCH",
   "DGX": "WATCH",
-  "URI": "WATCH"
+  "MA": "WATCH"
  },
  "runs": [
   {
@@ -875,6 +876,23 @@
     "TRGP": "WATCH",
     "DGX": "WATCH",
     "URI": "WATCH"
+   }
+  },
+  {
+   "run": "2026-12-01T14:44",
+   "asof": "2026-12-01",
+   "signals": {
+    "TRV": "HOLD",
+    "AIZ": "HOLD",
+    "GWW": "HOLD",
+    "CAH": "HOLD",
+    "MRNA": "WATCH",
+    "CPAY": "WATCH",
+    "MAS": "WATCH",
+    "TRGP": "WATCH",
+    "EXR": "WATCH",
+    "DGX": "WATCH",
+    "MA": "WATCH"
    }
   }
  ]
