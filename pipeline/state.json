@@ -216,8 +216,8 @@
   "CPAY": "WATCH",
   "MAS": "WATCH",
   "TRGP": "WATCH",
-  "EXR": "WATCH",
   "DGX": "WATCH",
+  "EXR": "WATCH",
   "MA": "WATCH"
  },
  "runs": [
@@ -894,6 +894,31 @@
     "DGX": "WATCH",
     "MA": "WATCH"
    }
+  },
+  {
+   "run": "2026-12-02T07:01",
+   "asof": "2026-12-01",
+   "signals": {
+    "TRV": "HOLD",
+    "AIZ": "HOLD",
+    "GWW": "HOLD",
+    "CAH": "HOLD",
+    "MRNA": "WATCH",
+    "CPAY": "WATCH",
+    "MAS": "WATCH",
+    "TRGP": "WATCH",
+    "DGX": "WATCH",
+    "EXR": "WATCH",
+    "MA": "WATCH"
+   }
   }
- ]
+ ],
+ "pilot": {
+  "armed": true,
+  "pil": [],
+  "losses": 0,
+  "notok_streak": 117,
+  "last_asof": "2026-12-01",
+  "why": "the A+ system has just started and no pilot buy has proven itself yet"
+ }
 }
