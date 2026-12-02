@@ -4,29 +4,29 @@
    "entry": 385.37,
    "stop": 354.54,
    "since": "2026-10-20",
-   "last": 400.06,
-   "gain_pct": 3.8
+   "last": 408.04,
+   "gain_pct": 5.9
   },
   "AIZ": {
    "entry": 297.76,
    "stop": 273.94,
    "since": "2026-11-04",
-   "last": 319.43,
-   "gain_pct": 7.3
+   "last": 315.77,
+   "gain_pct": 6.0
   },
   "GWW": {
    "entry": 1389.23,
    "stop": 1278.09,
    "since": "2026-11-05",
-   "last": 1439.66,
-   "gain_pct": 3.6
+   "last": 1445.07,
+   "gain_pct": 4.0
   },
   "CAH": {
    "entry": 259.84,
    "stop": 239.05,
    "since": "2026-11-05",
-   "last": 265.27,
-   "gain_pct": 2.1
+   "last": 268.85,
+   "gain_pct": 3.5
   }
  },
  "history": [
@@ -212,13 +212,14 @@
   "AIZ": "HOLD",
   "GWW": "HOLD",
   "CAH": "HOLD",
-  "MRNA": "WATCH",
+  "GRMN": "WATCH",
+  "OKTA": "WATCH",
   "CPAY": "WATCH",
+  "NUE": "WATCH",
   "MAS": "WATCH",
-  "TRGP": "WATCH",
-  "DGX": "WATCH",
   "EXR": "WATCH",
-  "MA": "WATCH"
+  "FAST": "WATCH",
+  "MET": "WATCH"
  },
  "runs": [
   {
@@ -911,14 +912,32 @@
     "EXR": "WATCH",
     "MA": "WATCH"
    }
+  },
+  {
+   "run": "2026-12-02T14:37",
+   "asof": "2026-12-02",
+   "signals": {
+    "TRV": "HOLD",
+    "AIZ": "HOLD",
+    "GWW": "HOLD",
+    "CAH": "HOLD",
+    "GRMN": "WATCH",
+    "OKTA": "WATCH",
+    "CPAY": "WATCH",
+    "NUE": "WATCH",
+    "MAS": "WATCH",
+    "EXR": "WATCH",
+    "FAST": "WATCH",
+    "MET": "WATCH"
+   }
   }
  ],
  "pilot": {
   "armed": true,
   "pil": [],
   "losses": 0,
-  "notok_streak": 117,
-  "last_asof": "2026-12-01",
+  "notok_streak": 118,
+  "last_asof": "2026-12-02",
   "why": "the A+ system has just started and no pilot buy has proven itself yet"
  }
 }
