@@ -1,32 +1,25 @@
 {
  "positions": {
-  "TRV": {
-   "entry": 385.37,
-   "stop": 354.54,
-   "since": "2026-10-20",
-   "last": 406.16,
-   "gain_pct": 5.4
-  },
   "AIZ": {
    "entry": 297.76,
    "stop": 273.94,
    "since": "2026-11-04",
-   "last": 313.22,
-   "gain_pct": 5.2
+   "last": 305.79,
+   "gain_pct": 2.7
   },
   "GWW": {
    "entry": 1389.23,
    "stop": 1278.09,
    "since": "2026-11-05",
-   "last": 1462.24,
-   "gain_pct": 5.3
+   "last": 1428.65,
+   "gain_pct": 2.8
   },
   "CAH": {
    "entry": 259.84,
    "stop": 239.05,
    "since": "2026-11-05",
-   "last": 267.46,
-   "gain_pct": 2.9
+   "last": 267.83,
+   "gain_pct": 3.1
   }
  },
  "history": [
@@ -205,10 +198,18 @@
    "price": 435.64,
    "entry": 475.65,
    "reason": "close 435.64 < stop 437.6"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "TRV",
+   "signal": "SELL",
+   "price": 390.8,
+   "entry": 385.37,
+   "reason": "failed Trend Template"
   }
  ],
  "last_signals": {
-  "TRV": "HOLD",
+  "TRV": "SELL",
   "AIZ": "HOLD",
   "GWW": "HOLD",
   "CAH": "HOLD"
@@ -990,14 +991,24 @@
     "GWW": "HOLD",
     "CAH": "HOLD"
    }
+  },
+  {
+   "run": "2026-12-10T14:42",
+   "asof": "2026-12-10",
+   "signals": {
+    "TRV": "SELL",
+    "AIZ": "HOLD",
+    "GWW": "HOLD",
+    "CAH": "HOLD"
+   }
   }
  ],
  "pilot": {
   "armed": true,
   "pil": [],
   "losses": 0,
-  "notok_streak": 123,
-  "last_asof": "2026-12-09",
+  "notok_streak": 124,
+  "last_asof": "2026-12-10",
   "why": "the A+ system has just started and no pilot buy has proven itself yet"
  }
 }
