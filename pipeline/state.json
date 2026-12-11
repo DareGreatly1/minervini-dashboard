@@ -4,22 +4,22 @@
    "entry": 297.76,
    "stop": 273.94,
    "since": "2026-11-04",
-   "last": 305.79,
-   "gain_pct": 2.7
+   "last": 300.1,
+   "gain_pct": 0.8
   },
   "GWW": {
    "entry": 1389.23,
    "stop": 1278.09,
    "since": "2026-11-05",
-   "last": 1428.65,
-   "gain_pct": 2.8
+   "last": 1425.41,
+   "gain_pct": 2.6
   },
   "CAH": {
    "entry": 259.84,
    "stop": 239.05,
    "since": "2026-11-05",
-   "last": 267.83,
-   "gain_pct": 3.1
+   "last": 267.29,
+   "gain_pct": 2.9
   }
  },
  "history": [
@@ -209,7 +209,6 @@
   }
  ],
  "last_signals": {
-  "TRV": "SELL",
   "AIZ": "HOLD",
   "GWW": "HOLD",
   "CAH": "HOLD"
@@ -1001,14 +1000,23 @@
     "GWW": "HOLD",
     "CAH": "HOLD"
    }
+  },
+  {
+   "run": "2026-12-11T14:45",
+   "asof": "2026-12-11",
+   "signals": {
+    "AIZ": "HOLD",
+    "GWW": "HOLD",
+    "CAH": "HOLD"
+   }
   }
  ],
  "pilot": {
   "armed": true,
   "pil": [],
   "losses": 0,
-  "notok_streak": 124,
-  "last_asof": "2026-12-10",
+  "notok_streak": 125,
+  "last_asof": "2026-12-11",
   "why": "the A+ system has just started and no pilot buy has proven itself yet"
  }
 }
