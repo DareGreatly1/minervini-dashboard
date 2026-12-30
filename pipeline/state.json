@@ -4,8 +4,8 @@
    "entry": 259.84,
    "stop": 239.05,
    "since": "2026-11-05",
-   "last": 282.1,
-   "gain_pct": 8.6
+   "last": 282.94,
+   "gain_pct": 8.9
   }
  },
  "history": [
@@ -1097,14 +1097,21 @@
    "signals": {
     "CAH": "HOLD"
    }
+  },
+  {
+   "run": "2026-12-30T13:36",
+   "asof": "2026-12-30",
+   "signals": {
+    "CAH": "HOLD"
+   }
   }
  ],
  "pilot": {
   "armed": true,
   "pil": [],
   "losses": 0,
-  "notok_streak": 136,
-  "last_asof": "2026-12-29",
+  "notok_streak": 137,
+  "last_asof": "2026-12-30",
   "why": "the A+ system has just started and no pilot buy has proven itself yet"
  }
 }
