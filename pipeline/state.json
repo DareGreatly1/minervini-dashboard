@@ -1118,6 +1118,13 @@
    "signals": {
     "CAH": "HOLD"
    }
+  },
+  {
+   "run": "2027-01-01T13:38",
+   "asof": "2026-12-31",
+   "signals": {
+    "CAH": "HOLD"
+   }
   }
  ],
  "pilot": {
